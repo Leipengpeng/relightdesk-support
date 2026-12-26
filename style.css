@@ -37,6 +37,9 @@ details[open] summary{color:var(--tint);padding-bottom:8px}
 .policy section{border-top:1px solid var(--rule);padding-top:25px;margin-top:25px}
 footer{border-top:1px solid var(--rule);padding:16px 0 20px;font-size:14px;gap:12px;flex-wrap:wrap;color:var(--dull)}
 footer a{color:var(--tint)}
+.sites{display:flex;align-items:center;flex-wrap:wrap;gap:0 20px}
+.sites a{white-space:nowrap}
+@media(max-width:640px){footer{row-gap:0}.sites{order:1;flex-basis:100%}}
 @media(max-width:560px){body{padding-inline:20px;font-size:16px}header{gap:9px;flex-wrap:wrap;padding:16px 0}nav{font-size:14px;gap:15px}.brand{font-size:18px;gap:9px}img{width:36px;height:36px;border-radius:8px}main{padding:30px 0 20px}.contact{padding:20px}.faq{margin-top:28px}h2{font-size:19px}section{margin-top:23px}details p{padding-right:0}}
 @media(max-width:361px){body{padding-inline:16px}nav{font-size:13px;gap:12px}header{padding:12px 0}h1{font-size:31px}}
 @media print{body{background:white;color:black}header nav,footer{display:none}section{break-inside:avoid}p,summary,.faq,details p,.date,.policy section p,.contact p{color:#242424}.contact{background:none}}
